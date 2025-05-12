@@ -1,1 +1,61 @@
-Sample
+# DRAFT!!!!!!!!!! - NEED TO CHECK 
+
+### 1. Fully Functional Embedded System Prototype
+**Deliverable:**  
+A working prototype integrating the air pressure sensor, BLE communication, and blockchain logging on a microcontroller platform (e.g. B-L475E-IOT01A).
+
+**KPIs:**  
+- The system can detect a blow with >???? (ASK DHANAN FOR %) accuracy under normal indoor conditions.
+- Sensor response time is less than 500 ms from blow to system trigger.
+- Error margin?
+---
+
+### 2. BLE Peer-to-Peer Transfer Module
+**Deliverable:**  
+Implementation of BLE-based file transmission between two devices upon a triggered event.
+
+**KPIs:**  
+- BLE connection setup time < 2 seconds.
+- File transfer success rate ≥ 90% for payloads up to 100 KB.
+- Transfer latency ≤ 3 seconds for 100 KB payloads at ≤ 1-meter range.
+
+---
+
+### 3. Blockchain Event Logging Subsystem
+**Deliverable:**  
+A lightweight blockchain or hash-chain ledger that logs each transfer event with timestamp, device ID, and hash of payload.
+
+**KPIs:**  
+- 100% of file transfers are logged immutably with unique identifiers.
+- Event retrieval and verification time < 1 second per record.
+- No duplicate or lost log entries.
+
+---
+
+### 4. Integrated Web Dashboard or CLI Tool  -ASK GROUP IF WE WANT TO DO CORE DISPLAY / WEB DISPLAY / INSTEAD OF COMMAND LINE
+**Deliverable:**  
+A command-line tool to review transfer logs from the blockchain, including timestamps and device information.
+
+**KPIs:**  
+- All blockchain entries visible and verifiable through the dashboard within 2 seconds of event.
+- Usability rating ≥ 4/5 from peer review (user experience and clarity). If we test, need further discurssion. 
+
+---
+
+### 5. Comprehensive Technical Documentation - COmplete task?!?
+**Deliverable:**  
+Complete documentation covering system architecture, firmware code, BLE protocol flow, blockchain schema, and usage instructions.
+
+**KPIs:**  
+- Documentation covers all core modules with >90% completeness.
+- Peer-reviewed by at least 2 external reviewers with average rating ≥ 4.5/5.
+- Readability score (Flesch Reading Ease) ≥ 60.
+
+---
+
+Other potential deliverables:
+- Pass X% test case coverage of at least 80%
+- Sensor calibration and signal help - air pressure is BAD so maybe not. 
+- File Transfer Mechanism (time/success rate/amount of data)
+- Power management (active power draw/ battery uptime/ idle power)
+- Security and Encryption Framework (all files encrypted before/ hashes match/ resilience from attacks)
