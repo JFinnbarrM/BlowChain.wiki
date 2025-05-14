@@ -26,26 +26,26 @@ User engagement data, such as time of interaction, can be logged and tracked in 
 
 ❌ **Digital Alternatives:**  
    - Internet-dependent → vulnerable to remote attacks.
-   - Centralized databases → risk of data breaches.
+   - Centralized databases → risk of data modification breaches.
 
 ### Solution
-*Blowchain* proposes an advanced digital lockbox for user specific high security scenarios, combining environmental sensing, offline architecture, and blockchain-backed accountability so that users can remove user error from lockbox security.
+*Blowchain* proposes an advanced digital lockbox, combining environmental sensing, offline architecture, and blockchain based accountability to remove user error from lockbox security.
 
 ### Core Security Features  
 | Feature | Benefit |  
 |---------|---------|  
-| **Human Presence Detection** <br>(CO₂ + particle sensors) | Prevents spoofing by verifying live human access attempts. |  
-| **Blockchain Immutable Logs** | Tamper-proof record of all access events (successful/failed). |  
-| **Dynamic Access Tokens** <br>(NFT-based credentials) | Time-bound, revocable permissions per user (no static codes). |  
-| **Tamper Detection** <br>(Magnetometer trigger) | Alerts + logs forced entry attempts in real time. |  
-| **Offline-First Design** <br>(BLE-only to base station) | No direct internet exposure → immunity to remote hacking. |  
+| **Human Presence Detection** <br>(CO₂ + particle sensors) | Prevents spoofing by verifying access attempt is by a human.  |  
+| **Blockchain Immutable Logs**                             | Tamper-proof record of all events.                            |  
+| **Dynamic Access Tokens** <br>(NFT-based credentials)     | Time-bound, revocable permissions per user (no static codes). |  
+| **Tamper Detection** <br>(Magnetometer trigger)           | Alerts + logs forced entry attempts in real time.             |  
+| **Offline-First Design** <br>(BLE-only to base station)   | No direct internet exposure → immunity to remote hacking.     |  
 
 ### How It Works  
-1. **User approaches** → Sensors verify human presence.
-2. **BLE connects** → Token validity checked via local base station.
-3. **Access granted/denied** → Event cryptographically signed.
-4. **Log written** → To blockchain via base station.
-5. **Syncs** → key metrics to the cloud for remote monitoring.
+1. User generates a passcode.
+2. User verify's their presence using sensors.
+3. User Enters passcode.
+4. Log event is generated.
+5. Log event is added to the blockchain.
 
 **Use Cases:**  
 - Real estate (secure property showings).
