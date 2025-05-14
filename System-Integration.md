@@ -29,22 +29,23 @@
 
 ## 5. Key Processes
 1. **User Authentication**:
-   - Passcode entered on M5Stack
-   - CO₂/VOC verified by Thingy:52
-   - nRF52840 validates credentials
+   - Passcode entered on M5Stack.
+   - CO₂/VOC verified by Thingy:52.
+   - nRF52840 validates credentials.
 
 2. **Tamper Detection**:
-   - Disco L475 monitors magnetometer
-   - Triggers alerts for anomalies
+   - Disco L475 monitors magnetometer.
+   - Triggers alerts for anomalies.
 
 3. **Data Logging**:
-   - All events signed by nRF52840
-   - Batched to blockchain via PC
+   - All events signed by nRF52840.
+   - Batched to blockchain via PC.
+   - Key metrics uploaded to cloud summary.
 
 ## 6. Security Features
-- Multi-factor authentication (CO₂ + passcode)
-- Time-bound access tokens
-- Tamper-proof blockchain logs
-- Offline BLE mesh operation
+- Multi-factor authentication (CO₂ + passcode).
+- Time-bound access tokens.
+- Tamper-proof blockchain logs.
+- Offline BLE mesh operation.
 
 ---
