@@ -9,3 +9,4 @@
 - [[4. System Integration]]
 - [[5. Wireless Network Communications]]
 - [[6. Deliverables and Key Performance Criteria]]
+- [[Poster]]
