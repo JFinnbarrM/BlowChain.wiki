@@ -8,6 +8,15 @@ File acceptance requires a physical gesture from the user, detected through onbo
 
 User engagement data, such as time of interaction, can be logged and tracked in a blockchain, to enable data analytics for campaign managers or advertisers. This can be used to analyse and develop engagement and participation strategies.
 
+| **Equipment** | **Function** |
+|-|-|
+Thingy52                |   |
+M5Stack Core2           |   |
+nrf52840 DK             |   |
+Disco L475              |   |
+M5 stack speaker (I2S)  |   |
+PC                      |   |
+
 ---
 
 ## BlowChain: FileShare
