@@ -1,9 +1,9 @@
-**Short Title:** *Hermes-Gold*
+**Short Title:**  
+*Hermes-Gold*
 
 ---
 
 # Audioworm
-
 **Long Title**  
 *???*
 
