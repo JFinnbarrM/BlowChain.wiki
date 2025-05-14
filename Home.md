@@ -9,13 +9,4 @@ File acceptance requires a physical gesture from the user, detected through onbo
 
 User engagement data, such as time of interaction, can be logged and tracked in a blockchain, to enable data analytics for campaign managers or advertisers. This can be used to analyse and develop engagement and participation strategies.
 
-# Team
-
-James McAuley
-
-Niall Waller
-
-Dhanan Balasaravanan
-
-
 
