@@ -8,6 +8,6 @@
 - [[DIKW Pyramid Abstraction]]
 - [[System Integration]]
 - [[Wireless Network Communications]]
-- [[Deliverables and Key Performance Indicator]]
+- [[Deliverables and KPI's]]
 - [[Task Allocation]]
 - [[Poster]]
