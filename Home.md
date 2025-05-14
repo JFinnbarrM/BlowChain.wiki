@@ -9,4 +9,12 @@ File acceptance requires a physical gesture from the user, detected through onbo
 
 User engagement data, such as time of interaction, can be logged and tracked in a blockchain, to enable data analytics for campaign managers or advertisers. This can be used to analyse and develop engagement and participation strategies.
 
+# BlowChain: FileShare
+**Long Title:** *Air-Triggered Peer-to-Peer File Transfer with Secure Blockchain Logging*
+
+# BlowChain: LockBox
+**Long Title:** *Tamper-Proof Breath-Triggered Lock-Box with Secure-Blockchain Password-Generation and Access-Logging*
+
+# BlowChain: WindMule
+**Long Title:** *Data-Collection and Blockchain-Secured Data-Sharing for Windfarm-Development Advertising*
 
