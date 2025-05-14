@@ -20,6 +20,9 @@ Disco L475              | Tamper Detector       | Uses magnetometer to detect ta
 PC                      | Cloud metrics gateway | Uploads metrics to cloud dashboard               |
 Servo                   | Lock mechanism        | Simulates locking/unlocking                      |
 
-Blockchain maintained and synced between (1) Thingy52 (2) nrf52840 DK (3) PC
+Blockchain maintained and synced between 
+(1) Thingy52  
+(2) nrf52840 DK  
+(3) PC  
 
 ---
