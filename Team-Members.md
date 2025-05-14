@@ -1,11 +1,11 @@
 ## Team Member List and Roles
 
 ### 1. James McAuley – *Blockchain Developer*  
-**Role:**  
+**Role:**
 Develops and integrates the **blockchain ledger system** to log each file transfer event securely and immutably.
 
 **Justification:**  
-> ADD HERE
+A nescassary component of this project is its security to ensure 
 
 ### 2. Niall Waller – *Wireless Communication Specialist*  
 **Role:**  
