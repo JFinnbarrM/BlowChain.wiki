@@ -20,11 +20,11 @@ User engagement data, such as time of interaction, can be logged and tracked in 
 ## BlowChain: LockBox
 
 ### Current Problem
-❌ **Traditional Lockboxes:**  
+**Traditional Lockboxes:**  
    - Single shared access code → weak security & no accountability.
    - Manual logs → unreliable auditing.
 
-❌ **Digital Alternatives:**  
+**Digital Alternatives:**  
    - Internet-dependent → vulnerable to remote attacks.
    - Centralized databases → risk of data modification breaches.
 
