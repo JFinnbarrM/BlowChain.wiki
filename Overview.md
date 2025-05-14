@@ -5,15 +5,37 @@
 ---
 
 ## BlowChain: LockBox
-Traditional physical lockboxes are limited to a single access code at a time, which is often shared for convenience—compromising both security and accountability. While digital alternatives can support multiple credentials, they are typically connected to the internet, increasing the risk of remote attacks and data breaches. Manual record-keeping further weakens the reliability of access logs.
+## The Limitations of Current Solutions  
+❌ **Traditional Lockboxes:**  
+   - Single shared access code → weak security & no accountability  
+   - Manual logs → unreliable auditing  
 
-BlowChain reimagines the digital lockbox by integrating environmental sensing, embedded security, and decentralized recordkeeping. It offers a more secure and auditable access system by combining physical presence verification with blockchain-backed access control.
+❌ **Digital Alternatives:**  
+   - Internet-dependent → vulnerable to remote attacks  
+   - Centralized databases → risk of data breaches  
 
-a) *Human Presence Detection:* Uses a CO₂ and particle sensor to verify the presence of a real human attempting access, reducing the risk of remote or automated spoofing attacks.
-b) *Immutable Access Logs:* Employs blockchain technology to log every access attempt (successful or otherwise) in a tamper-proof, distributed ledger. This ensures transparency and accountability without reliance on user maintained logs.
-c) *Per User Access Tokens:* Generates unique, blockchain-minted access tokens that can be assigned, revoked, or expired without compromising the entire system. These tokens replace static codes with time-bound, traceable credentials.
-d) *Tamper Detection:* Integrates a magnetometer to detect physical tampering or forced entry attempts, enhancing physical security with immediate event logging.
-c) *Offline Architecture:* Operates without Wi-Fi, relying solely on short-range Bluetooth Low Energy (BLE) for communication with a local base station. This minimizes the attack surface while maintaining local control.
+## The BlowChain Advantage  
+**A hybrid physical-digital lockbox** combining environmental sensing, offline architecture, and blockchain-backed accountability.  
+
+### Core Security Features  
+| Feature | Benefit |  
+|---------|---------|  
+| **Human Presence Detection** <br>(CO₂ + particle sensors) | Prevents spoofing by verifying live human access attempts |  
+| **Blockchain Immutable Logs** | Tamper-proof record of all access events (successful/failed) |  
+| **Dynamic Access Tokens** <br>(NFT-based credentials) | Time-bound, revocable permissions per user (no static codes) |  
+| **Tamper Detection** <br>(Magnetometer trigger) | Alerts + logs forced entry attempts in real time |  
+| **Offline-First Design** <br>(BLE-only to base station) | Zero internet exposure → immunity to remote hacking |  
+
+### How It Works  
+1. **User approaches** → Sensors verify human presence  
+2. **BLE connects** → Token validity checked via local base station  
+3. **Access granted/denied** → Event cryptographically signed  
+4. **Log written** → To blockchain via base station (delayed sync if offline)  
+
+**Use Cases:**  
+- Real estate (secure property showings)
+- Rental units (self-check-in with logs)
+- Shared facilities (granular access control)
 
 ---
 
