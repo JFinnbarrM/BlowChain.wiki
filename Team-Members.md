@@ -5,7 +5,7 @@
 Develops and integrates the blockchain ledger system to log events and manage data in a secure and tamper-proof manner.
 
 **Justification:**  
-I’m responsible for designing and implementing the blockchain layer because this project demands secure, decentralized logging of sensitive data. Blockchain ensures that all transactions or records are immutable and verifiable, which is essential for maintaining trust and transparency in the system.
+I’m responsible for designing and implementing the blockchain layer because this project demands secure, decentralized logging of sensitive data.
 
 ### 2. Niall Waller – *Wireless Communication Specialist*  
 **Role:**  
