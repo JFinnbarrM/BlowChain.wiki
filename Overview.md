@@ -5,7 +5,7 @@
 ---
 
 ## BlowChain: LockBox
-## The Limitations of Current Solutions  
+
 ❌ **Traditional Lockboxes:**  
    - Single shared access code → weak security & no accountability  
    - Manual logs → unreliable auditing  
@@ -14,8 +14,7 @@
    - Internet-dependent → vulnerable to remote attacks  
    - Centralized databases → risk of data breaches  
 
-## The BlowChain Advantage  
-**A hybrid physical-digital lockbox** combining environmental sensing, offline architecture, and blockchain-backed accountability.  
+*Blowchain* proposes an advanced digital lockbox for user specific high security scenarios, combining environmental sensing, offline architecture, and blockchain-backed accountability.
 
 ### Core Security Features  
 | Feature | Benefit |  
@@ -36,6 +35,7 @@
 - Real estate (secure property showings)
 - Rental units (self-check-in with logs)
 - Shared facilities (granular access control)
+- Companies that create or access intellectual property that needs to be stored.
 
 ---
 
