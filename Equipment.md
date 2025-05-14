@@ -1,7 +1,7 @@
 ## AudioWorm
 | Equipment | Function |
 |-----------|----------|
-Thingy52                | test |
+Thingy52                |   |
 M5Stack Core2           |   |
 nrf52840 DK             |   |
 Disco L475              |   |
