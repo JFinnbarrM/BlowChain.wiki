@@ -5,7 +5,7 @@
 Develops and integrates the **blockchain ledger system** to log each file transfer event securely and immutably.
 
 **Justification:**  
-A nescassary component of this project is its security to ensure 
+The project relys on an immutable blockchain ledger to ensure security. 
 
 ### 2. Niall Waller – *Wireless Communication Specialist*  
 **Role:**  
