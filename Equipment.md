@@ -24,5 +24,6 @@ Blockchain maintained and synced between:
 1. Thingy52  
 2. nrf52840 DK  
 3. PC  
+4. Other lockboxes in the ecosystem
 
 ---
