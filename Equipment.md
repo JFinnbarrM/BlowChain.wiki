@@ -1,6 +1,5 @@
 ## AudioWorm
-| Equipment | Function |
-|-----------|----------|
+| **Equipment** | **Function** |
 Thingy52                |   |
 M5Stack Core2           |   |
 nrf52840 DK             |   |
