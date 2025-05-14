@@ -3,6 +3,7 @@
 - [[Home]]
 - [[1. Project Description]]
 - [[1.1 Team Members & Roles]]
+- [[1.2 Equipment]]
 - [[2. Project Block Diagram]]
 - [[3. DIKW Pyramid Abstraction]]
 - [[4. System Integration]]
