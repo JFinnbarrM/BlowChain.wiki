@@ -18,7 +18,7 @@
 | Passcode hashes   | M5Stack Core2 | User authentication            |
 | Blockchain hashes | nRF52840 DK   | Immutable event logging        |
 
-## 4. Device Roles
+## 3. Device Roles
 | Device          | Primary Role                     | Secondary Role           |
 |-----------------|----------------------------------|--------------------------|
 | Thingy:52      | Human presence verification      | BLE relay                |
@@ -27,7 +27,7 @@
 | Disco L475     | Tamper detection                | Temp monitoring          |
 | PC             | Cloud gateway                   | Dashboard aggregation    |
 
-## 5. Key Processes
+## 4. Key Processes
 1. **User Authentication**:
    - Passcode entered on M5Stack.
    - CO₂/VOC verified by Thingy:52.
@@ -42,7 +42,7 @@
    - Batched to blockchain via PC.
    - Key metrics uploaded to cloud summary.
 
-## 6. Security Features
+## 5. Security Features
 - Multi-factor authentication (CO₂ + passcode).
 - Time-bound access tokens.
 - Tamper-proof blockchain logs.
