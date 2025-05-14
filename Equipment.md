@@ -21,8 +21,8 @@ PC                      | Cloud metrics gateway | Uploads metrics to cloud dashb
 Servo                   | Lock mechanism        | Simulates locking/unlocking                      |
 
 Blockchain maintained and synced between:  
-(1) Thingy52  
-(2) nrf52840 DK  
-(3) PC  
+1. Thingy52  
+2. nrf52840 DK  
+3. PC  
 
 ---
