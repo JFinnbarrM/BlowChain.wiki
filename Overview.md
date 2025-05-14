@@ -16,7 +16,7 @@
    - Centralized databases → risk of data breaches.
 
 ### Solution
-*Blowchain* proposes an advanced digital lockbox for user specific high security scenarios, combining environmental sensing, offline architecture, and blockchain-backed accountability.
+*Blowchain* proposes an advanced digital lockbox for user specific high security scenarios, combining environmental sensing, offline architecture, and blockchain-backed accountability so that users can remove user error from lockbox security.
 
 ### Core Security Features  
 | Feature | Benefit |  
@@ -25,13 +25,14 @@
 | **Blockchain Immutable Logs** | Tamper-proof record of all access events (successful/failed). |  
 | **Dynamic Access Tokens** <br>(NFT-based credentials) | Time-bound, revocable permissions per user (no static codes). |  
 | **Tamper Detection** <br>(Magnetometer trigger) | Alerts + logs forced entry attempts in real time. |  
-| **Offline-First Design** <br>(BLE-only to base station) | Zero internet exposure → immunity to remote hacking. |  
+| **Offline-First Design** <br>(BLE-only to base station) | No direct internet exposure → immunity to remote hacking. |  
 
 ### How It Works  
 1. **User approaches** → Sensors verify human presence.
 2. **BLE connects** → Token validity checked via local base station.
 3. **Access granted/denied** → Event cryptographically signed.
-4. **Log written** → To blockchain via base station (delayed sync if offline)  .
+4. **Log written** → To blockchain via base station.
+5. **Syncs** → key metrics to the cloud for remote monitoring.
 
 **Use Cases:**  
 - Real estate (secure property showings).
@@ -48,7 +49,7 @@
 - High barriers to entry prevent widespread preliminary testing.
 
 ### Solution
-*Blowchain* proposes a low-cost, decentralized wind data collection method for preliminary site assessment.
+*Blowchain* proposes a low-cost, decentralized wind data collection method for preliminary site assessment so that developers can have access to preliminary data before making major investments into site suitability serveying.
 
 ### Key Features:
 - 🌀 **Lightweight sensors** for easy deployment.
@@ -63,11 +64,9 @@
 - **Verifiable data history** through blockchain technology.
 - **Scalable network** of wind monitoring nodes.
 
-## How It Works
+### How It Works
 1. **Deploy** sensors on lightweight 10m poles.
 2. **Collect** wind speed/direction data continuously.
 3. **Transfer** data via mobile collection units.
 4. **Store** permanently on blockchain.
-5. **Analyze** potential through public dashboard.
-
-In this way developers can have access to preliminary data before making major investments into site suitability serveying.
+5. **Analyze/Advertise** potential through public dashboard.
