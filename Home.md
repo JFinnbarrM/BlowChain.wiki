@@ -1,4 +1,4 @@
-**Short Title:** *Hermes-Gold*
+*Hermes-Gold*
 # Audioworm
 
 This project aims to create a decentralised content distribution designed for live events and environments. 
