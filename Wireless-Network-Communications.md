@@ -29,5 +29,6 @@ PC:
 1. Thread that configures metrics from blockchain data and sends them to the cloud dashboard.
 2. Manages the blockchain of recorded events.
 3. Starts a BLE Mesh node to manage blockchain syncing.
+4. Uploads to and verifies with a public blockchain based on hashes of the IoT blockchain to preserve data security.
 
 ---
