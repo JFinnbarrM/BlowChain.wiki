@@ -15,6 +15,7 @@
    - Internet-dependent → vulnerable to remote attacks.
    - Centralized databases → risk of data breaches.
 
+### Solution
 *Blowchain* proposes an advanced digital lockbox for user specific high security scenarios, combining environmental sensing, offline architecture, and blockchain-backed accountability.
 
 ### Core Security Features  
@@ -46,8 +47,8 @@
 - Initial wind strength assessments are **time-consuming and expensive**.
 - High barriers to entry prevent widespread preliminary testing.
 
-### The BlowChain Solution
-**Low-cost, decentralized wind data collection** for preliminary site assessment.
+### Solution
+*Blowchain* proposes a low-cost, decentralized wind data collection method for preliminary site assessment.
 
 ### Key Features:
 - 🌀 **Lightweight sensors** for easy deployment.
