@@ -1,7 +1,7 @@
 ## Team Member List and Roles
 
 ### 1. James McAuley – *Blockchain Developer*  
-**Role:**
+**Role:**  
 Develops and integrates the **blockchain ledger system** to log each file transfer event securely and immutably.
 
 **Justification:**  
@@ -15,7 +15,7 @@ Handles the implementation of **Bluetooth Low Energy (BLE)** protocols for peer-
 My role is to establish efficient and low-power wireless communication between all devices involved. Since this project requires reliable, short-range data transfer without continuous internet connectivity, I’m focusing on optimizing BLE protocols to ensure timely and energy-efficient transmissions.
 
 ### 3. Dhanan Balasaravanan – *Embedded Systems Engineer*  
-**Role:** 
+**Role:**   
 Responsible for integrating sensors and peripherals with real time microcontroller firmware.
 
 **Justification:**  
