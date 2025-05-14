@@ -1,6 +1,6 @@
 ---
 
 ## BlowChain: LockBox  
-![LockBox_BlockDiagram](https://github.com/JFinnbarrM/BlowChain/blob/main/wiki_assets/LockBox_BlockDiagram.png)
+![image](https://github.com/user-attachments/assets/55602ca8-828f-4786-b07e-fc7961693748)
 
 ---
