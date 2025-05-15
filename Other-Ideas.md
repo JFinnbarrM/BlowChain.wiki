@@ -1,5 +1,3 @@
----
-
 # Audioworm
 
 This project aims to create a decentralised content distribution system designed for live events and environments. 
@@ -33,8 +31,6 @@ Information: The data can be organised into demographic groups, providing metric
 ⇧
 
 Data: The raw data for the system consists of individual user interactions with the devices, including the time of interaction, and sensor readings reflecting engagement with the device.
-
----
 
 ---
 
