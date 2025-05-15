@@ -19,9 +19,7 @@ Disco L475              |   |
 M5 stack speaker (I2S)  |   |
 PC                      |   |
 
---
 
-# AudioWorm
 Wisdom: Understanding the engagement patterns of different users and demographics, alongside interaction types, allow for event organisers to more strategically develop interactive content, optimised for participation and content delivery, to help achieve campaign goals for live events.
 
 ⇧
