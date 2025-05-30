@@ -11,4 +11,5 @@
 - [[6. Deliverables and Key Performance Criteria]]
 - [[Progress Log]]
 - [[Poster]]
+- [[Dashboard]]
 - [[Other Ideas]]
