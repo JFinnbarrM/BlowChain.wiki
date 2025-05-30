@@ -8,6 +8,6 @@ https://www.onlinegantt.com/#/gantt
 ---
 
 # Completion Timeline  
-(15/05/2025) Project Implementation Plan.  
+(15/05/2025) Project Implementation Plan.
 
 ---
